@@ -1,4 +1,4 @@
-# DevAtlas — Phase 1
+# DevAtlas - coding assistance companion notebook
 
 DevAtlas is a native Windows desktop companion and offline programming handbook. The first release includes a small library focused on practical C++ and Win32 process enumeration.
 
